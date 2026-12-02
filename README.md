@@ -89,6 +89,13 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
   <img src="./profile/stats-detailed.svg" alt="Detailed GitHub activity statistics" />
 </p>
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahmed3900/wahmed3900/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/wahmed3900/wahmed3900/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Education
 
 - **Bachelor’s Degree, Computer Science** — California State University, Sacramento · September 2014–August 2017
