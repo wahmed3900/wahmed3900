@@ -85,8 +85,23 @@
 
 ## Education
 
-- **Bachelor’s Degree, Computer Science** — California State University, Sacramento · September 2014–August 2017
-- **Associate’s Degree, Computer Science** — American River College · April 2010–September 2012
+<table>
+  <tr>
+    <td width="48" valign="top"><img src="./profile/education-icon.svg" width="40" height="40" alt="Education" /></td>
+    <td valign="top">
+      <sub><strong>SEP 2014 – AUG 2017</strong></sub><br />
+      <strong>BACHELOR'S DEGREE, COMPUTER SCIENCE</strong> &nbsp;—&nbsp; <strong>CALIFORNIA STATE UNIVERSITY, SACRAMENTO</strong>
+    </td>
+  </tr>
+  <tr><td colspan="2" height="18"></td></tr>
+  <tr>
+    <td width="48" valign="top"><img src="./profile/education-icon.svg" width="40" height="40" alt="Education" /></td>
+    <td valign="top">
+      <sub><strong>APR 2010 – SEP 2012</strong></sub><br />
+      <strong>ASSOCIATE'S DEGREE, COMPUTER SCIENCE</strong> &nbsp;—&nbsp; <strong>AMERICAN RIVER COLLEGE</strong>
+    </td>
+  </tr>
+</table>
 
 ## Contact
 
