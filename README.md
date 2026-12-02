@@ -45,27 +45,29 @@
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>Backend</h3>
       <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express" alt="Django, FastAPI, Node.js, Express" />
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>Databases</h3>
       <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>Cloud &amp; DevOps</h3>
       <img src="https://skillicons.dev/icons?i=aws,kubernetes,git" alt="AWS, Kubernetes, Git" />
     </td>
+    <td width="50%" valign="top">
+      <h3>AI &amp; LLM</h3>
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/claude-dark.svg" width="48" height="48" alt="Claude" title="Claude" />
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/chatgpt-dark.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
+      <img src="./profile/llm-integration.svg" width="48" height="48" alt="LLM integration" title="LLM integration" />
+      <img src="./profile/prompt-engineering.svg" width="48" height="48" alt="Prompt engineering" title="Prompt engineering" />
+    </td>
   </tr>
 </table>
-
-### AI & LLM
-
-<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/claude-dark.svg" width="48" height="48" alt="Claude" title="Claude" />
-<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/chatgpt-dark.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
-<img src="./profile/llm-integration.svg" width="48" height="48" alt="LLM integration" title="LLM integration" />
-<img src="./profile/prompt-engineering.svg" width="48" height="48" alt="Prompt engineering" title="Prompt engineering" />
 
 ## 📊 GitHub Analytics
 
