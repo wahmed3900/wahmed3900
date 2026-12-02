@@ -83,4 +83,4 @@ I’m open to opportunities and collaborations in full-stack engineering, backen
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/effortlessmarket)
 [![X](https://img.shields.io/badge/X-181717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AWaqus)
 [![Email](https://img.shields.io/badge/EMAIL-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wahmed07860786@gmail.com)
-[![Phone](https://img.shields.io/badge/PHONE-181717?style=for-the-badge)](tel:+12792922348)
+![Phone: +1 279-292-2348](https://img.shields.io/badge/PHONE%20%2B1%20279%20292%202348-181717?style=for-the-badge)
