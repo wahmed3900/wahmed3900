@@ -3,14 +3,8 @@
   <h3>Senior Full-Stack &amp; AI Application Developer</h3>
   <p>Building reliable web applications and AI-powered products that turn complex workflows and unstructured data into useful outcomes.</p>
   <p><strong>8+ years</strong> across backend and full-stack development, REST APIs, cloud-ready applications, and LLM integrations.</p>
-  <p>
-    <img src="https://img.shields.io/badge/REST_APIs-334155?style=flat-square" alt="REST APIs" />
-    <img src="https://img.shields.io/badge/Full--Stack-334155?style=flat-square" alt="Full-stack development" />
-    <img src="https://img.shields.io/badge/AI_%26_LLM-334155?style=flat-square" alt="AI and LLM applications" />
-  </p>
-  <p>
+   <p>
     <img src="https://img.shields.io/badge/Sacramento%2C_CA-475569?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" alt="Sacramento, California" />
-    <a href="tel:+12792922348"><img src="https://img.shields.io/badge/Call-475569?style=flat-square&amp;logo=phone&amp;logoColor=white" alt="Call Waqas" /></a>
     <a href="mailto:wahmed07860786@gmail.com"><img src="https://img.shields.io/badge/Email-475569?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Waqas" /></a>
     <a href="https://github.com/wahmed3900"><img src="https://img.shields.io/badge/GitHub-475569?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
   </p>
