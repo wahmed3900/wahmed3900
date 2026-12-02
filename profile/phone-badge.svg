@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="28" viewBox="0 0 200 28" role="img" aria-label="Phone: +1 279-292-2348">
+  <rect width="200" height="28" fill="#181717"/>
+  <path fill="#fff" transform="translate(9 5) scale(.75)" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.36 11.36 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/>
+  <text x="34" y="18" fill="#fff" font-family="Verdana, sans-serif" font-size="10" font-weight="bold" letter-spacing=".5">PHONE +1 279 292 2348</text>
+</svg>
