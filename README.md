@@ -83,6 +83,12 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
   <img src="./profile/stats.svg" alt="GitHub statistics" />
 </p>
 
+## 📈 GitHub Statistics in Detail
+
+<p align="center">
+  <img src="./profile/stats-detailed.svg" alt="Detailed GitHub activity statistics" />
+</p>
+
 ## Education
 
 - **Bachelor’s Degree, Computer Science** — California State University, Sacramento · September 2014–August 2017
