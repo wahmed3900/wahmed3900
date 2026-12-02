@@ -62,10 +62,10 @@
 
 ### AI & LLM
 
-![Claude](https://img.shields.io/badge/Claude-282828?style=for-the-badge&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-282828?style=for-the-badge&logo=openai&logoColor=white)
-![LLM integration](https://img.shields.io/badge/LLM_Integration-282828?style=for-the-badge)
-![Prompt engineering](https://img.shields.io/badge/Prompt_Engineering-282828?style=for-the-badge)
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/claude-dark.svg" width="48" height="48" alt="Claude" title="Claude" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/chatgpt-dark.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
+<img src="./profile/llm-integration.svg" width="48" height="48" alt="LLM integration" title="LLM integration" />
+<img src="./profile/prompt-engineering.svg" width="48" height="48" alt="Prompt engineering" title="Prompt engineering" />
 
 ## 📊 GitHub Analytics
 
