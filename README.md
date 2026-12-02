@@ -76,6 +76,13 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
 ![LLM integration](https://img.shields.io/badge/LLM_Integration-282828?style=for-the-badge)
 ![Prompt engineering](https://img.shields.io/badge/Prompt_Engineering-282828?style=for-the-badge)
 
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wahmed3900&layout=compact&langs_count=8&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=c9d1d9" alt="Most used languages" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=wahmed3900&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=2f81f7&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub statistics" height="180" />
+</p>
+
 ## Education
 
 - **Bachelor’s Degree, Computer Science** — California State University, Sacramento · September 2014–August 2017
