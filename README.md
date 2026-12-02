@@ -80,9 +80,9 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
 I’m open to opportunities and collaborations in full-stack engineering, backend development, and AI-powered applications.
 
 <p align="center">
-  <a href="https://github.com/wahmed3900"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/wahmed3900"><img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/effortlessmarket"><img src="./profile/linkedin-badge.svg" alt="LinkedIn" /></a>
-  <a href="https://x.com/AWaqus"><img src="https://img.shields.io/badge/X-181717?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
-  <a href="mailto:wahmed07860786@gmail.com"><img src="https://img.shields.io/badge/EMAIL-181717?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/AWaqus"><img src="https://img.shields.io/badge/X-6D28D9?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+  <a href="mailto:wahmed07860786@gmail.com"><img src="https://img.shields.io/badge/EMAIL-B42318?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   <img src="./profile/phone-badge.svg" alt="Phone: +1 279-292-2348" />
 </p>
