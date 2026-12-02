@@ -49,12 +49,29 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
 
 ## Technical Skills
 
-**Languages:** Python, JavaScript, TypeScript  
-**Frontend:** React.js, Vue.js, Nuxt.js, Next.js, Tailwind CSS  
-**Backend:** Django, FastAPI, Node.js, Express.js, REST APIs  
-**Databases:** PostgreSQL, MySQL, MongoDB  
-**Cloud & DevOps:** AWS, Kubernetes, Git, CI/CD  
-**AI:** Claude, ChatGPT, LLM integration, prompt engineering
+### Languages
+
+![Python, JavaScript, TypeScript](https://skillicons.dev/icons?i=python,js,ts)
+
+### Frontend
+
+![React, Vue, Nuxt, Next.js, Tailwind CSS](https://skillicons.dev/icons?i=react,vue,nuxtjs,nextjs,tailwind)
+
+### Backend
+
+![Django, FastAPI, Node.js, Express](https://skillicons.dev/icons?i=django,fastapi,nodejs,express)
+
+### Databases
+
+![PostgreSQL, MySQL, MongoDB](https://skillicons.dev/icons?i=postgres,mysql,mongodb)
+
+### Cloud & DevOps
+
+![AWS, Kubernetes, Git](https://skillicons.dev/icons?i=aws,kubernetes,git)
+
+### AI
+
+Claude · ChatGPT · LLM integration · Prompt engineering
 
 ## Education
 
