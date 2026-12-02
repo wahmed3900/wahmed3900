@@ -13,32 +13,6 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
 - **Full-stack development:** React, Vue, Nuxt, Next.js, TypeScript, and responsive user experiences.
 - **Delivery:** Agile collaboration, code reviews, CI/CD, cloud tooling, and technical documentation.
 
-## Selected Experience
-
-### Senior Back-end Developer | AI Web Developer
-**Upwork · Sacramento, California · July 2024–Present**
-
-- Engineer Python-based AI automation workflows that process unstructured data and reduce repetitive business operations.
-- Developed 5+ AI-powered solutions, including an AI phone receptionist with missed-call SMS follow-ups, a resume-matching system with hallucination detection and relevance scoring, and a market-analysis dashboard.
-- Integrate LLM services with backend APIs and external platforms to orchestrate data processing and task execution.
-- Work with stakeholders to translate operational needs into technical workflows, document integrations, and provide knowledge transfer.
-
-### Mid-level Full-Stack Developer
-**RewardStyle · New York · September 2021–March 2024**
-
-- Modernized a legacy PHP website and admin panel with Vue.js, Nuxt.js, React.js, and REST APIs, rebuilding existing features and delivering 20+ new features.
-- Helped grow the platform by 40,000 influencers and 5,000 brands over two years.
-- Collaborated with product and customer service teams to solve user-experience problems and improve the scalability of the interface.
-- Contributed to weekly agile planning and retrospectives, tracked work in Jira, and pair-programmed and reviewed code with three teammates.
-
-### Junior Back-end Developer
-**Bitwise Industries · Fresno, California · February 2017–December 2020**
-
-- Designed and maintained 40+ backend projects across e-commerce and SaaS, working with SQL and NoSQL databases.
-- Built full-stack applications using React, Django, and MySQL, and resolved 75+ UI and backend bugs across multiple modules.
-- Contributed to weekly releases and agile delivery practices that increased project delivery speed by 25%.
-- Partnered with senior engineers on code reviews, commit approvals, and documentation.
-
 ## Featured AI Solutions
 
 | Solution | Highlights |
