@@ -79,6 +79,7 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
 
 I’m open to opportunities and collaborations in full-stack engineering, backend development, and AI-powered applications.
 
-- **Email:** [wahmed07860786@gmail.com](mailto:wahmed07860786@gmail.com)
-- **Phone:** [+1 279-292-2348](tel:+12792922348)
-- **GitHub:** [github.com/wahmed3900](https://github.com/wahmed3900)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wahmed3900)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/effortlessmarket)
+
+**Email:** [wahmed07860786@gmail.com](mailto:wahmed07860786@gmail.com) · **Phone:** [+1 279-292-2348](tel:+12792922348)
