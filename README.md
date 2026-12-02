@@ -33,25 +33,32 @@
 
 ## Technical Skills
 
-### Languages
-
-![Python, JavaScript, TypeScript](https://skillicons.dev/icons?i=python,js,ts)
-
-### Frontend
-
-![React, Vue, Nuxt, Next.js, Tailwind CSS](https://skillicons.dev/icons?i=react,vue,nuxtjs,nextjs,tailwind)
-
-### Backend
-
-![Django, FastAPI, Node.js, Express](https://skillicons.dev/icons?i=django,fastapi,nodejs,express)
-
-### Databases
-
-![PostgreSQL, MySQL, MongoDB](https://skillicons.dev/icons?i=postgres,mysql,mongodb)
-
-### Cloud & DevOps
-
-![AWS, Kubernetes, Git](https://skillicons.dev/icons?i=aws,kubernetes,git)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Languages</h3>
+      <img src="https://skillicons.dev/icons?i=python,js,ts" alt="Python, JavaScript, TypeScript" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Frontend</h3>
+      <img src="https://skillicons.dev/icons?i=react,vue,nuxtjs,nextjs,tailwind" alt="React, Vue, Nuxt, Next.js, Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Backend</h3>
+      <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express" alt="Django, FastAPI, Node.js, Express" />
+    </td>
+    <td width="33%" valign="top">
+      <h3>Databases</h3>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
+    </td>
+    <td width="33%" valign="top">
+      <h3>Cloud &amp; DevOps</h3>
+      <img src="https://skillicons.dev/icons?i=aws,kubernetes,git" alt="AWS, Kubernetes, Git" />
+    </td>
+  </tr>
+</table>
 
 ### AI & LLM
 
