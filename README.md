@@ -69,9 +69,12 @@ I build reliable web applications and AI-powered products, with 8+ years of expe
 
 ![AWS, Kubernetes, Git](https://skillicons.dev/icons?i=aws,kubernetes,git)
 
-### AI
+### AI & LLM
 
-Claude · ChatGPT · LLM integration · Prompt engineering
+![Claude](https://img.shields.io/badge/Claude-282828?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-282828?style=for-the-badge&logo=openai&logoColor=white)
+![LLM integration](https://img.shields.io/badge/LLM_Integration-282828?style=for-the-badge)
+![Prompt engineering](https://img.shields.io/badge/Prompt_Engineering-282828?style=for-the-badge)
 
 ## Education
 
