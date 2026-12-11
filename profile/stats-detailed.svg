@@ -3,23 +3,23 @@
   <text x="24" y="38" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">wahmed3900 · GitHub Activity</text>
   <g fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">
     <text x="24" y="78" fill="#94A3B8">Total Stars</text><text x="199" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">9</text>
-    <text x="24" y="116" fill="#94A3B8">Commits</text><text x="199" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">1141</text>
-    <text x="24" y="154" fill="#94A3B8">Pull Requests</text><text x="199" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">51</text>
+    <text x="24" y="116" fill="#94A3B8">Commits</text><text x="199" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">1143</text>
+    <text x="24" y="154" fill="#94A3B8">Pull Requests</text><text x="199" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">52</text>
     <text x="264" y="78" fill="#94A3B8">Issues</text><text x="439" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">1</text>
     <text x="264" y="116" fill="#94A3B8">Public Repositories</text><text x="439" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">80</text>
     <text x="264" y="154" fill="#94A3B8">Followers</text><text x="439" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">1</text>
   </g>
   <line x1="24" y1="205" x2="496" y2="205" stroke="#1E293B"/>
   <text x="24" y="224" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12">Last 14 days</text>
-  <rect x="35" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="46" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="57" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="68" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="79" y="232" width="7" height="16" rx="2" fill="#60A5FA"/><rect x="90" y="230" width="7" height="18" rx="2" fill="#60A5FA"/><rect x="101" y="242" width="7" height="6" rx="2" fill="#60A5FA"/><rect x="112" y="210" width="7" height="38" rx="2" fill="#60A5FA"/><rect x="123" y="234" width="7" height="14" rx="2" fill="#60A5FA"/><rect x="134" y="236" width="7" height="12" rx="2" fill="#60A5FA"/><rect x="145" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="156" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="167" y="213" width="7" height="35" rx="2" fill="#60A5FA"/><rect x="178" y="245" width="7" height="3" rx="2" fill="#60A5FA"/>
+  <rect x="35" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="46" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="57" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="68" y="232" width="7" height="16" rx="2" fill="#60A5FA"/><rect x="79" y="230" width="7" height="18" rx="2" fill="#60A5FA"/><rect x="90" y="242" width="7" height="6" rx="2" fill="#60A5FA"/><rect x="101" y="210" width="7" height="38" rx="2" fill="#60A5FA"/><rect x="112" y="234" width="7" height="14" rx="2" fill="#60A5FA"/><rect x="123" y="236" width="7" height="12" rx="2" fill="#60A5FA"/><rect x="134" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="145" y="245" width="7" height="3" rx="2" fill="#60A5FA"/><rect x="156" y="213" width="7" height="35" rx="2" fill="#60A5FA"/><rect x="167" y="244" width="7" height="4" rx="2" fill="#60A5FA"/><rect x="178" y="245" width="7" height="3" rx="2" fill="#60A5FA"/>
   <g font-family="Segoe UI, sans-serif">
-    <text x="220" y="224" fill="#94A3B8" font-size="12">This week</text><text x="220" y="244" fill="#F8FAFC" font-size="16" font-weight="700">159</text>
-    <text x="300" y="224" fill="#94A3B8" font-size="12">Weekly trend</text><text x="300" y="244" fill="#22C55E" font-size="16" font-weight="700">+96</text>
+    <text x="220" y="224" fill="#94A3B8" font-size="12">This week</text><text x="220" y="244" fill="#F8FAFC" font-size="16" font-weight="700">102</text>
+    <text x="300" y="224" fill="#94A3B8" font-size="12">Weekly trend</text><text x="300" y="244" fill="#22C55E" font-size="16" font-weight="700">-21</text>
     <text x="390" y="224" fill="#94A3B8" font-size="12">Avg / day</text><text x="390" y="244" fill="#F8FAFC" font-size="16" font-weight="700">3.5</text>
   </g>
   <g font-family="Segoe UI, sans-serif">
     <text x="24" y="276" fill="#94A3B8" font-size="12">Active day</text><text x="24" y="293" fill="#F8FAFC" font-size="14" font-weight="700">Tuesday</text>
-    <text x="220" y="276" fill="#94A3B8" font-size="12">Current streak</text><text x="220" y="293" fill="#F8FAFC" font-size="14" font-weight="700">2 days</text>
+    <text x="220" y="276" fill="#94A3B8" font-size="12">Current streak</text><text x="220" y="293" fill="#F8FAFC" font-size="14" font-weight="700">0 days</text>
     <text x="390" y="276" fill="#94A3B8" font-size="12">Activity grade</text><text x="390" y="293" fill="#38BDF8" font-size="18" font-weight="800">A+</text>
   </g>
 </svg>
